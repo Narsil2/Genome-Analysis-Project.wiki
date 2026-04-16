@@ -33,12 +33,12 @@ Output - Differentially expressed genes between rich medium and human serum
 2. Assembly evaluation with BUSCO and MUMmerplot -  18/05/2026
 3. Plasmid/antibiotic resistance (clarify doubt)
 
-## Potential bottlenecks
-Canu and HTSeq is expected to run for a long time. There is also possibility that I might run out of storage or compute resources in Uppmax.
-
 Others:
 Wiki - 22/05/2026
 Presentation - 26/05/2025
+
+## Potential bottlenecks
+Canu and HTSeq is expected to run for a long time. There is also possibility that I might run out of storage or compute resources in Uppmax.
 
 ## Data Organisation
 I will use the raw files from the shared project folder in Uppmax. The code and the output files will be stored in my account on Uppmax (Max 32Gb) and the code will also be pushed to the GitHub repo. I will stick to the recommended data management plan suggested in the study manual (numbered subfolders with clear separation between data and code). This section will be updated when I add more subfolders as I progress with my study.
