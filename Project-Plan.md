@@ -33,6 +33,9 @@ Output - Differentially expressed genes between rich medium and human serum
 2. Assembly evaluation with BUSCO and MUMmerplot -  18/05/2026
 3. Plasmid/antibiotic resistance (clarify doubt)
 
+## Potential bottlenecks
+Canu and HTSeq is expected to run for a long time. There is also possibility that I might run out of storage or compute resources in Uppmax.
+
 Others:
 Wiki - 22/05/2026
 Presentation - 26/05/2025
