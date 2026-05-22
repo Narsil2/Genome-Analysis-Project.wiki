@@ -41,4 +41,6 @@ Presentation - 26/05/2025
 Canu and HTSeq is expected to run for a long time. There is also possibility that I might run out of storage or compute resources in Uppmax.
 
 ## Data Organisation
-I will use the raw files from the shared project folder in Uppmax. The code and the output files will be stored in my account on Uppmax (Max 32Gb) and the code will also be pushed to the GitHub repo. I will stick to the recommended data management plan suggested in the study manual (numbered subfolders with clear separation between data and code). This section will be updated when I add more subfolders as I progress with my study.
+I will use the raw files from the shared project folder in Uppmax. The code and the output files will be stored in my account on Uppmax (Max 32Gb) and the code will also be pushed to the GitHub repo. I will stick to the recommended data management plan suggested in the study manual (numbered subfolders with clear separation between data and code). 
+
+<img width="357" height="740" alt="image" src="https://github.com/user-attachments/assets/c1c66d61-ecd1-48be-8776-7d6455b9460e" />
