@@ -10,7 +10,7 @@ This is the wiki for the replication study of ['RNA-seq and Tn-seq reveal fitnes
 * [[Assembly-with-Canu]]
 * [[Evaluation-with-Quast]]
 * [[Annotation-with-Prokka]]
-* [[Synteny-analysis-with-Blast-and-MUMmerplot]]
+* [[Synteny-analysis-with-MUMmerplot]]
 
 ## RNASeq analysis
 * [[Quality-control-with-FastQC]]
