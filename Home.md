@@ -18,8 +18,3 @@ This is the wiki for the replication study of ['RNA-seq and Tn-seq reveal fitnes
 * [[Alignment-with-BWA]]
 * [[Differential-expression-analysis-with-HTSeq-DEseq2]]
 
-## Extra
-* [[Antibiotic-resistance-genes-with-ResFinder]]
-* [[Assembly-evaluation-with-BUSCO-&-MUMmer]]
-* [[Grade-4]]
-* [[Grade-5]]
