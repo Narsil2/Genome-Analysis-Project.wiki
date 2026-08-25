@@ -1,1 +1,0 @@
-# Synteny analysis with Blast and MUMmerplot
