@@ -18,3 +18,4 @@ The full results can be found in [results.pdf](https://github.com/Narsil2/Genome
 
 ## Discussion
 
+The assembly is contiguous, and the quality metrics look good. 
