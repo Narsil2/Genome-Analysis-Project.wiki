@@ -18,4 +18,4 @@ The full results can be found in [results.pdf](https://github.com/Narsil2/Genome
 
 ## Discussion
 
-The assembly is contiguous, and the quality metrics look good. 
+The assembly is contiguous, and the quality metrics look good. The N50 is equal to the largest contig, and that is similar to the genome size of E.faecium (2.8Mb). So, the largest contig is 50% of the total assembly, and it is most likely the entire chromosome of E.faecium and the rest being plasmids. This means the assembly is of good quality.
