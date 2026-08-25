@@ -3,8 +3,10 @@
 
 I used the following command to run Prokka
 
-`prokka --outdir ~/Genome_Analysis/outputs/03-annotation/ --prefix E.faecium-annotation \
-	~/Genome_Analysis/outputs/01-genome-assembly/E.faecium.contigs.fasta`
+```bash
+prokka --outdir ~/Genome_Analysis/outputs/03-annotation/ --prefix E.faecium-annotation \
+	~/Genome_Analysis/outputs/01-genome-assembly/E.faecium.contigs.fasta
+```
 
 ## Result
 
