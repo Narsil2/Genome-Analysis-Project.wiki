@@ -51,4 +51,6 @@ Upregulated genes in Serum
 
 From the differential expression analysis, I can see that the most upregulated genes in Serum are variants of the pur gene. This is the same as the genes found in the study by Zhang et al. The pur family codes for the synthesis of nucleotides required for DNA and RNA production. E.faecium must be undergoing a metabolic adjustment to survive in the nutrient deficient serum conditions. The upregulation of purine biosynthesis genes means the bacterium is adapting for an increased nucleotide demand. Other genes related to Glucose uptake and stress were also upregulated.
 
+The most downregulated gene was lacC1 which is involved in lactose catabolism. This shows that E.faecium changes from relying on lactose to other sources in serum, supporting the theory that there is a change in metabolic activity.
+
 I have replicated most of the findings by Zhang et al., with differences attributable to differences in the software tools used for the analysis.
