@@ -17,7 +17,7 @@ I also used a similar script to generate FastQC reports for the raw files.
 ## Result
 The reports for the trimmed data can be found [here](https://github.com/Narsil2/Genome-Analysis-Project/tree/master/Genome_Analysis/outputs/05-fastqc/trimmed). The reports for the raw files can be found [here](https://github.com/Narsil2/Genome-Analysis-Project/tree/master/Genome_Analysis/outputs/05-fastqc).
 
-<img width="356" height="666" alt="image" src="https://github.com/user-attachments/assets/e477eb80-e37a-4e37-b269-f37ac7cb969a" />
+<img width="356" height="666" alt="image" src="https://github.com/user-attachments/assets/e477eb80-e37a-4e37-b269-f37ac7cb969a" /> <br>
  Most report summaries looked like this
 
 ## Discussion
