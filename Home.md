@@ -15,5 +15,5 @@ This is the wiki for the replication study of ['RNA-seq and Tn-seq reveal fitnes
 ## RNASeq analysis
 * [[Trimming-with-Trimmomatic-&-Quality-control-with-FastQC]]
 * [[Alignment-with-BWA]]
-* [[Differential-expression-analysis-with-HTSeq-DEseq2]]
+* [[Differential-expression-analysis-with-HTSeq-&-DEseq2]]
 
