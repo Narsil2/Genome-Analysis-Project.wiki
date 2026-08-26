@@ -1,1 +1,0 @@
-# Assembly evaluation with BUSCO & MUMmer
