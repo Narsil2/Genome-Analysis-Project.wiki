@@ -1,10 +1,9 @@
 # Genome Analysis Project
 
-This is the wiki for the replication study of ['RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum - Zhang et al. (2017)'](https://pubmed.ncbi.nlm.nih.gov/29162049/). The aim and workflow can be found in [[Project-Plan]]. The methods, results, and discussions of each method can be found in the following pages.
+This is the wiki for the replication study of ['RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum - Zhang et al. (2017)'](https://pubmed.ncbi.nlm.nih.gov/29162049/). The aim and workflow can be found in [[Aim-Project-Plan]]. The methods, results, and discussions of each method can be found in the following pages.
 
 ## Overview and Plan
-* [[Paper-Overview]]
-* [[Project-Plan]]
+* [[Aim-Project-Plan]]
 
 ## Genome assembly and evaluation
 * [[Assembly-with-Canu]]
