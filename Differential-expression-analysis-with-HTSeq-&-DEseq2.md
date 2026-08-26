@@ -47,4 +47,8 @@ Upregulated genes in Serum
 | 39088.53882 | 8.283628792    | 0.278130796 | 29.78321319 | 6.45E-195 | 6.56E-194 | AENJPLPP_00581 | AENJPLPP_00581 | CDS          | purD        | Phosphoribosylamine--glycine ligase                      | 6.3.4.13  | COG0151 | purD         | purD<br>(AENJPLPP_00581) | Up in serum    |
 | 7811.816549 | 8.063523959    | 0.228814964 | 35.24036984 | 4.82E-272 | 6.92E-271 | AENJPLPP_00583 | AENJPLPP_00583 | CDS          | purN        | Phosphoribosylglycinamide formyltransferase              | 2.1.2.2   |         | purN         | purN<br>(AENJPLPP_00583) | Up in serum    |
 
-## Discussion
+## Discussion (Biological Interpretation)
+
+From the differential expression analysis, I can see that the most upregulated genes in Serum are variants of the pur gene. This is the same as the genes found in the study by Zhang et al. The pur family codes for the synthesis of nucleotides required for DNA and RNA production. E.faecium must be undergoing a metabolic adjustment to survive in the nutrient deficient serum conditions. The upregulation of purine biosynthesis genes means the bacterium is adapting for an increased nucleotide demand.
+
+I have replicated most of the findings by Zhang et al., with differences attributable to differences in the software tools used for the analysis.
