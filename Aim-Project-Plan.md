@@ -3,8 +3,6 @@ This study aims to replicate and compare results with the article ['RNA-seq and 
 
 I will assemble the genome of E.faecium and evaluate it. I will also analyse how E.faecium survives in human serum by comparing RNA-seq expression in human serum and rich medium. Additionally, I will try to identify the genes that contribute to antibiotic resistance in the species.
 
-# Paper overview
-
 # Project Plan
 ## Basic analyses
 ### Genome assembly and annotation 
@@ -15,7 +13,7 @@ Input - PacBio raw sequencing reads
 |2| Assembly evaluation with Quast | 20/04/2026|
 |3| Annotation with Prokka | 24/04/2026|
 |4| Synteny comparison using Blast | 28/04/2026 |
-|5| Visualisation with Artemis Comparison Tool | 28/04/2026 |
+
  
 Output - Assembled and annotated genome plus visualisation for synteny comparison with closely related genome
 
