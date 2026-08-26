@@ -13,8 +13,7 @@ This is the wiki for the replication study of ['RNA-seq and Tn-seq reveal fitnes
 * [[Synteny-analysis-with-MUMmerplot]]
 
 ## RNASeq analysis
-* [[Quality-control-with-FastQC]]
-* [[Trimming-with-Trimmomatic]]
+* [[Trimming-with-Trimmomatic-&-Quality-control-with-FastQC]]
 * [[Alignment-with-BWA]]
 * [[Differential-expression-analysis-with-HTSeq-DEseq2]]
 
